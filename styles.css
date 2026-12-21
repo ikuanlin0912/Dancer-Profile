@@ -1144,24 +1144,24 @@ button {
   .tech-text { line-height: 1.08; }
 }
 
-/* Soft Aurora sits behind the entire portfolio and shows through the glass. */
+/* Liquid Chrome sits behind the entire portfolio and shows through the glass. */
 body { isolation: isolate; }
-.soft-aurora {
+.liquid-chrome {
   position: fixed;
   inset: 0;
   z-index: -1;
   overflow: hidden;
   pointer-events: none;
-  background: radial-gradient(ellipse at 20% 42%, #341633 0%, transparent 55%),
-    radial-gradient(ellipse at 80% 60%, #22204b 0%, transparent 58%), #09090d;
+  background: radial-gradient(ellipse at 20% 42%, #303238 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 60%, #202228 0%, transparent 58%), #09090d;
 }
-.soft-aurora__canvas {
+.liquid-chrome__canvas {
   display: block;
   width: 100%;
   height: 100%;
   opacity: 0;
 }
-.aurora-ready .soft-aurora__canvas { opacity: 1; }
+.chrome-ready .liquid-chrome__canvas { opacity: .68; }
 .hero { background: rgba(9,9,13,.12); }
 .hero-media { opacity: .86; }
 .about, .experience, .competition, .profile, .teaching, .gallery, .contact {
