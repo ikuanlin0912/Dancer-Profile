@@ -1143,3 +1143,30 @@ button {
   .primary-nav { background: rgba(12,12,16,.96); }
   .tech-text { line-height: 1.08; }
 }
+
+/* Soft Aurora sits behind the entire portfolio and shows through the glass. */
+body { isolation: isolate; }
+.soft-aurora {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+  background: radial-gradient(ellipse at 20% 42%, #341633 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 60%, #22204b 0%, transparent 58%), #09090d;
+}
+.soft-aurora__canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+}
+.aurora-ready .soft-aurora__canvas { opacity: 1; }
+.hero { background: rgba(9,9,13,.12); }
+.hero-media { opacity: .86; }
+.about, .experience, .competition, .profile, .teaching, .gallery, .contact {
+  background: rgba(9,9,13,.32);
+}
+.experience, .profile, .gallery { background: rgba(9,9,13,.46); }
+.contact { background: rgba(9,9,13,.25); }
+.site-footer { background: rgba(9,9,13,.5); }
