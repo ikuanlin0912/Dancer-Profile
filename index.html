@@ -64,10 +64,13 @@
 
     <main id="main-content">
       <section id="home" class="hero" aria-labelledby="hero-title" data-section>
-        <picture class="hero-media" aria-hidden="true">
+        <div class="hero-media" aria-hidden="true">
+          <picture>
           <source srcset="assets/images/hero-lin-yi-kuan.webp" type="image/webp">
           <img src="assets/images/hero-lin-yi-kuan.jpg" width="1920" height="1280" alt="">
         </picture>
+          <canvas class="halftone-reveal-canvas"></canvas>
+        </div>
         <div class="hero-shade"></div>
         <div class="hero-content">
           <p class="eyebrow">Taipei · Available for collaboration</p>
@@ -314,5 +317,6 @@
     <script src="script.js" defer></script>
     <script src="tech-text.js" defer></script>
     <script src="liquid-chrome.js" defer></script>
+    <script src="halftone-reveal.js" defer></script>
   </body>
 </html>
